@@ -16,13 +16,13 @@ jobs:
   report:
     runs-on: ubuntu-latest
     env:
-      PROJECT_PATH: .      # same value as project-path below
+      PROJECT_PATH: ./src/main/java/fr/inria/corese/core/next      # same value as project-path below
     steps:
       - uses: actions/checkout@v4
-      - uses: moosetechnology/setup-MooseCI@v2
+      - uses: moosetechnology/setup-MooseCI@v2.3.0
         with:
           project-path: ${{ env.PROJECT_PATH }}
-          project-language: java
+          project-language: corese
           comment-on-pr: false
       - name: Prepare the site
         run: |
