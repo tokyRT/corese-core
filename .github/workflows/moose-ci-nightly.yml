@@ -19,6 +19,27 @@ jobs:
       PROJECT_PATH: ./src/main/java/fr/inria/corese/core/next      # same value as project-path below
     steps:
       - uses: actions/checkout@v4
+
+      # The ANTLR parser (fr.inria.corese.core.next.generated.antlr) is generated at build time.
+      # MooseCI needs it in the analyzed folder: without it, types such as SparqlParserListener are unknown.
+      - uses: actions/setup-java@v4
+        with:
+          java-version: 21
+          distribution: 'temurin'
+      - name: Cache Gradle
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: ${{ runner.os }}-gradle-${{ hashFiles('**/*.gradle*', '**/gradle-wrapper.properties', '**/gradle.properties') }}
+          restore-keys: |
+            ${{ runner.os }}-gradle-
+      - name: Generate the ANTLR parser
+        run: ./gradlew generateGrammarSource
+      - name: Copy the generated parser into the analyzed folder
+        run: cp -R build/generated-src/antlr/fr/inria/corese/core/next/generated "$PROJECT_PATH/"
+
       - uses: moosetechnology/setup-MooseCI@v2.3.0
         with:
           project-path: ${{ env.PROJECT_PATH }}
