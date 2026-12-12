@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="218pt" height="136pt" viewBox="0 0 218 136" style="background-color:#1D2535" version="1.1">
+<defs>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro');
+</style>
+</defs>
+<rect x="-35.352000000000004" y="-16.055999999999997" width="70.70400000000001" height="32.111999999999995" fill="none" transform="matrix(1,0,0,1,35.495999999999995,120.112)" />
+<rect x="-34.352000000000004" y="-15.056" width="68.70400000000001" height="30.112" fill="#333D5E" fill-opacity="0.6980392156862745" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="5 10" stroke-dashoffset="0" stroke-linecap="Square" stroke-linejoin="Miter" transform="matrix(1,0,0,1,35.495999999999995,120.112)" />
+<text style="font-family: 'Source Sans Pro'; font-size: 16.0px;" textLength="59.92000000000001" lengthAdjust="spacingAndGlyphs" transform="matrix(1,0,0,1,6.143999999999991,125.8)" fill="#FFFFFF" >common</text>
+<rect x="-30.895999999999997" y="-16.055999999999997" width="61.791999999999994" height="32.111999999999995" fill="none" transform="matrix(1,0,0,1,104.744,120.112)" />
+<rect x="-29.895999999999997" y="-15.056" width="59.791999999999994" height="30.112" fill="#333D5E" fill-opacity="0.6980392156862745" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="5 10" stroke-dashoffset="0" stroke-linecap="Square" stroke-linejoin="Miter" transform="matrix(1,0,0,1,104.744,120.112)" />
+<text style="font-family: 'Source Sans Pro'; font-size: 16.0px;" textLength="50.4" lengthAdjust="spacingAndGlyphs" transform="matrix(1,0,0,1,79.848,125.8)" fill="#FFFFFF" >storage</text>
+<rect x="-20.64" y="-16.055999999999997" width="41.28" height="32.111999999999995" fill="none" transform="matrix(1,0,0,1,67.892,68)" />
+<rect x="-19.64" y="-15.056" width="39.28" height="30.112" fill="#333D5E" fill-opacity="0.6980392156862745" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="5 10" stroke-dashoffset="0" stroke-linecap="Square" stroke-linejoin="Miter" transform="matrix(1,0,0,1,67.892,68)" />
+<text style="font-family: 'Source Sans Pro'; font-size: 16.0px;" textLength="30.416000000000004" lengthAdjust="spacingAndGlyphs" transform="matrix(1,0,0,1,53.251999999999995,73.688)" fill="#FFFFFF" >data</text>
+<rect x="-39.608000000000004" y="-16.055999999999997" width="79.21600000000001" height="32.111999999999995" fill="none" transform="matrix(1,0,0,1,178.248,120.112)" />
+<rect x="-38.608000000000004" y="-15.056" width="77.21600000000001" height="30.112" fill="#333D5E" fill-opacity="0.6980392156862745" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="5 10" stroke-dashoffset="0" stroke-linecap="Square" stroke-linejoin="Miter" transform="matrix(1,0,0,1,178.248,120.112)" />
+<text style="font-family: 'Source Sans Pro'; font-size: 16.0px;" textLength="68.528" lengthAdjust="spacingAndGlyphs" transform="matrix(1,0,0,1,144.64,125.8)" fill="#FFFFFF" >generated</text>
+<rect x="-25.176000000000002" y="-16.055999999999997" width="50.352000000000004" height="32.111999999999995" fill="none" transform="matrix(1,0,0,1,178.248,68)" />
+<rect x="-24.176000000000002" y="-15.056" width="48.352000000000004" height="30.112" fill="#333D5E" fill-opacity="0.6980392156862745" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="5 10" stroke-dashoffset="0" stroke-linecap="Square" stroke-linejoin="Miter" transform="matrix(1,0,0,1,178.248,68)" />
+<text style="font-family: 'Source Sans Pro'; font-size: 16.0px;" textLength="38.544000000000004" lengthAdjust="spacingAndGlyphs" transform="matrix(1,0,0,1,159.072,73.688)" fill="#FFFFFF" >query</text>
+<rect x="-11.936" y="-16.055999999999997" width="23.872" height="32.111999999999995" fill="none" transform="matrix(1,0,0,1,109.00000000000001,15.888000000000005)" />
+<rect x="-10.936" y="-15.056" width="21.872" height="30.112" fill="#333D5E" fill-opacity="0.6980392156862745" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="5 10" stroke-dashoffset="0" stroke-linecap="Square" stroke-linejoin="Miter" transform="matrix(1,0,0,1,109.00000000000001,15.888000000000007)" />
+<text style="font-family: 'Source Sans Pro'; font-size: 16.0px;" textLength="12.608" lengthAdjust="spacingAndGlyphs" transform="matrix(1,0,0,1,103.06400000000002,21.576000000000008)" fill="#FFFFFF" >io</text>
+<line x1="57.91061037764814" y1="84.05600000000001" x2="48.11718095194155" y2="99.80964842055876" fill="none" stroke="#FFFFFF" stroke-width="1" />
+<polyline points="46.510620702090016,92.92350551152782 48.996231464694915,98.39561334460483 55.00332386097248,98.20308817070722 45.47738962235185,104.056 " fill="#FFFFFF" fill-opacity="0.4" />
+<line x1="73.848" y1="120.112" x2="75.848" y2="120.112" fill="none" stroke="#FFFFFF" stroke-width="1" />
+<polyline points="70.848,125.112 74.18299999999999,120.112 70.848,115.112 80.848,120.112 " fill="#FFFFFF" fill-opacity="0.4" />
+<line x1="153.072" y1="77.19056624075318" x2="75.54482697553662" y2="105.49206843092101" fill="none" stroke="#FFFFFF" stroke-width="1" />
+<polyline points="78.527064681927,99.08065218623814 77.10887035839032,104.9211102042953 81.95624322021949,108.47430613731139 70.848,107.20665770006725 " fill="#FFFFFF" fill-opacity="0.4" />
+<line x1="97.06400000000001" y1="31.019089617592698" x2="83.6542931151868" y2="48.01837552742497" fill="none" stroke="#FFFFFF" stroke-width="1" />
+<polyline points="82.82535598561559,40.996063711846126 84.68549000040707,46.71114257805748 90.67660493076565,47.18943839785375 80.557605772183,51.944 " fill="#FFFFFF" fill-opacity="0.4" />
+<line x1="153.072" y1="68" x2="93.532" y2="68" fill="none" stroke="#FFFFFF" stroke-width="1" />
+<polyline points="98.532,63 95.197,68 98.532,73 88.532,68 " fill="#FFFFFF" fill-opacity="0.4" />
+<line x1="93.38969174086583" y1="104.056" x2="82.1332294095558" y2="88.13836282944675" fill="none" stroke="#FFFFFF" stroke-width="1" />
+<polyline points="89.10251338942415,89.33380450847187 83.09457415264619,89.49778965165251 80.93778773053067,95.1076468093151 79.24630825913418,84.05600000000001 " fill="#FFFFFF" fill-opacity="0.4" />
+<line x1="178.248" y1="84.05600000000001" x2="178.248" y2="99.056" fill="none" stroke="#FFFFFF" stroke-width="1" />
+<polyline points="173.248,94.05600000000001 178.248,97.39099999999999 183.248,94.05599999999998 178.248,104.056 " fill="#FFFFFF" fill-opacity="0.4" />
+<line x1="120.93600000000004" y1="24.870336414048072" x2="152.91718129709193" y2="48.93750542620807" fill="none" stroke="#FFFFFF" stroke-width="1" />
+<polyline points="145.91556590187798,49.92613167383814 151.5868060635584,47.936342733135355 151.92855504946186,41.93589003099413 156.91230211851394,51.944 " fill="#FFFFFF" fill-opacity="0.4" />
+<line x1="85.37021273417766" y1="84.05600000000001" x2="96.62667506548767" y2="99.97363717055326" fill="none" stroke="#FFFFFF" stroke-width="1" />
+<polyline points="89.65739108561932,98.77819549152814 95.66533032239728,98.6142103483475 97.8221167445128,93.00435319068491 99.51359621590929,104.056 " fill="#FFFFFF" fill-opacity="0.4" />
+<line x1="155.6010046054651" y1="84.05600000000001" x2="131.46989596513765" y2="101.16418912528223" fill="none" stroke="#FFFFFF" stroke-width="1" />
+<polyline points="132.6569856610227,94.19347767996165 132.8281698551484,100.20121610400122 138.44060741045826,102.3512788211673 127.39099539453483,104.056 " fill="#FFFFFF" fill-opacity="0.4" />
+</svg>
